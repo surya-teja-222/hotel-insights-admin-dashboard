@@ -105,4 +105,4 @@ pnpm dev
 
 ## Author
 
-[Surya Teja Reddy](https://www.linkedin.com/in/suryateja222/)
+[Surya Teja Reddy](https://www.linkedin.com/in/suryadw/)
